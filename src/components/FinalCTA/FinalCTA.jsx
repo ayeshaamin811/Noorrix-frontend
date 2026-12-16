@@ -26,12 +26,12 @@ const FinalCTA = () => {
         <span className="final-cta-tag">Get Started Today</span>
 
         <h2 className="final-cta-title">
-          Restore Your Car with <span>Confidence</span>
+          Service Your Car with <span>Confidence</span>
         </h2>
 
         <p className="final-cta-subtitle">
-          Professional dent repair and paint restoration designed to keep your
-          car looking its best.
+          Professional servicing and maintenance designed to keep your car
+          running at its best.
         </p>
 
         <div className="final-cta-buttons">

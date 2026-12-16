@@ -26,11 +26,10 @@
 }
 
 .cs-title {
-  font-size: clamp(28px, 5vw, 48px);
+  font-size: 42px;
   font-weight: 800;
   color: #fff;
   line-height: 1.1;
-  text-transform: uppercase;
 }
 
 .cs-title span {
