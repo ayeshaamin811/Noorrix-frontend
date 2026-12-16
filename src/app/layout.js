@@ -4,6 +4,7 @@ import "../styles/global.css";
 import ScrollToHash from "@/components/ScrollToHash";
 import WhatsAppButton from "@/components/WhatsApp/WhatsAppButton";
 import ChatBot from "@/components/ChatBot/ChatBot";
+import Snowfall from "@/components/Snowfall/Snowfall";
 
 import { AuthProvider } from "@/context/AuthContext";
 import { FavouritesProvider } from "@/context/FavouritesContext";
@@ -51,6 +52,9 @@ export default function RootLayout({ children }) {
 
         <WhatsAppButton />
         <ChatBot />
+
+        {/* Christmas snow: remove this line (and its import) after the season */}
+        <Snowfall />
       </body>
     </html>
   );
