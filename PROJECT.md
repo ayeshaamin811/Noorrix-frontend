@@ -72,7 +72,6 @@ noorrix-motors/
 │   │   ├── contact/page.js
 │   │   ├── cookie-policy/page.js
 │   │   ├── delivery/page.js
-│   │   ├── dents-paints/page.js
 │   │   ├── favourites/page.js
 │   │   ├── finance/page.js
 │   │   ├── forgot-password/page.js
@@ -99,13 +98,10 @@ noorrix-motors/
 │   │   ├── AboutSection/
 │   │   ├── AuthGuard/
 │   │   ├── AutoTraderBadge/
-│   │   ├── BeforeAfter/
 │   │   ├── BookingModal/
 │   │   ├── Browsebybudget/
 │   │   ├── CTA/
 │   │   ├── DealerContactCard/
-│   │   ├── DentsPaintsServices/
-│   │   ├── EstimateForm/
 │   │   ├── Faqs/
 │   │   ├── FeatureCards/
 │   │   ├── FinalCTA/
@@ -116,17 +112,13 @@ noorrix-motors/
 │   │   ├── LocationContact/
 │   │   ├── Navbar/
 │   │   ├── PoppularSearched/
-│   │   ├── RepairProcess/
 │   │   ├── ScrollToHash.jsx
 │   │   ├── ServicesSlider/
 │   │   ├── StatsCounter/
 │   │   ├── StockSubscribe/
 │   │   ├── Testimonials/
-│   │   ├── TrustSection/
-│   │   ├── TrustStrip/
 │   │   ├── VehicleSidebar/
 │   │   ├── WhatsApp/
-│   │   ├── WhatWeDo/
 │   │   └── WhyChooseUs/
 │   │
 │   ├── views/                           # Full page UI (one per route)
@@ -141,7 +133,6 @@ noorrix-motors/
 │   │   ├── Contact.jsx / Contact.css
 │   │   ├── CookiePolicy.jsx / CookiePolicy.css
 │   │   ├── Delivery.jsx / Delivery.css
-│   │   ├── DentsPaintsPage.jsx / DentsPaintsPage.css
 │   │   ├── Favourites/                  # Folder
 │   │   ├── Finance.jsx
 │   │   ├── ForgotPassword/              # Folder
@@ -224,7 +215,6 @@ The project uses **Next.js App Router** (file-system based routing). Every folde
 | `/servicing`                     | `src/app/servicing/page.js`                   |
 | `/warranty`                      | `src/app/warranty/page.js`                    |
 | `/delivery`                      | `src/app/delivery/page.js`                    |
-| `/dents-paints`                  | `src/app/dents-paints/page.js`                |
 | `/part-exchange`                 | `src/app/part-exchange/page.js`               |
 | `/sell-my-car`                   | `src/app/sell-my-car/page.js`                 |
 | `/vehicle-sourcing`              | `src/app/vehicle-sourcing/page.js`            |
@@ -360,7 +350,7 @@ USER BROWSER
 - Full specification in `docs/BLOGS_DYNAMIC_SPEC.md`
 
 ### 6. Services Pages
-- Finance, Servicing, Warranty, Delivery, Dents & Paints, Part Exchange, Vehicle Sourcing
+- Finance, Servicing, Warranty, Delivery, Part Exchange, Vehicle Sourcing
 - Each has its own route and view with tailored content
 
 ### 7. Auth System

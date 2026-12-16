@@ -18,14 +18,19 @@ const landRoverLogo = "/assets/images/cars-logos/land rover-01.png";
 const kiaLogo = "/assets/images/cars-logos/Kia-01.png";
 const citroenLogo = "/assets/images/cars-logos/Citroen-01.png";
 const fiatLogo = "/assets/images/cars-logos/fiat-01.png";
+const fordLogo = "/assets/images/cars-logos/Glossy Ford Oval Logo.png";
 const hondaLogo = "/assets/images/cars-logos/honda-01.png";
 const hyundaiLogo = "/assets/images/cars-logos/hyundai-01.png";
+const infinitiLogo = "/assets/images/cars-logos/infiniti-01.png";
+const jaguarLogo = "/assets/images/cars-logos/jaguar-01.png";
 const jeepLogo = "/assets/images/cars-logos/jeep-01.png";
 const mazdaLogo = "/assets/images/cars-logos/mazda-01.png";
 const mgLogo = "/assets/images/cars-logos/MG-01.png";
 const miniLogo = "/assets/images/cars-logos/MINI-01.png";
+const peugeotLogo = "/assets/images/cars-logos/peugeot-01.png";
 const renaultLogo = "/assets/images/cars-logos/Renault-01.png";
 const seatLogo = "/assets/images/cars-logos/SEAT-01.png";
+const skodaLogo = "/assets/images/cars-logos/skoda-01.png";
 const vauxhallLogo = "/assets/images/cars-logos/vauxhall-01.png";
 const MercedesLogo = "/assets/images/cars-logos/MERCEDES-01.png";
 
@@ -41,14 +46,19 @@ const makeItems = [
   { label: "Kia", logo: kiaLogo },
   { label: "Citroen", logo: citroenLogo },
   { label: "Fiat", logo: fiatLogo },
+  { label: "Ford", logo: fordLogo },
   { label: "Honda", logo: hondaLogo },
   { label: "Hyundai", logo: hyundaiLogo },
+  { label: "Infiniti", logo: infinitiLogo },
+  { label: "Jaguar", logo: jaguarLogo },
   { label: "Jeep", logo: jeepLogo },
   { label: "Mazda", logo: mazdaLogo },
   { label: "MG", logo: mgLogo },
   { label: "MINI", logo: miniLogo },
+  { label: "Peugeot", logo: peugeotLogo },
   { label: "Renault", logo: renaultLogo },
   { label: "SEAT", logo: seatLogo },
+  { label: "Skoda", logo: skodaLogo },
   { label: "Vauxhall", logo: vauxhallLogo },
   { label: "Mercedes-Benz", logo: MercedesLogo },
 ];

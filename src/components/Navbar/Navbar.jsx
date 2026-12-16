@@ -32,7 +32,6 @@ import {
   FaPhoneAlt,
   FaCarSide,
   FaTruckMoving,
-  FaSprayCan,
   FaHammer,
   FaInfoCircle,
   FaTag,
@@ -80,7 +79,6 @@ const items = [
   { label: "Vehicle Sourcing", icon: FaCarSide },
   { label: "Delivery", icon: FaTruckMoving },
   { label: "Servicing", icon: FaTools },
-  { label: "Dents and Paints", icon: FaSprayCan },
   { label: "Warranty", icon: FaShieldAlt },
 ];
 
@@ -100,7 +98,6 @@ const items = [
           if (label === "Vehicle Sourcing") linkTo = "/vehicle-sourcing";
           if (label === "Delivery") linkTo = "/delivery";
           if (label === "Servicing") linkTo = "/servicing";
-          if (label === "Dents and Paints") linkTo = "/dents-paints";
           if (label === "Warranty") linkTo = "/warranty";
           return (
             <Link href={linkTo} className="services-list-item" key={label}>
@@ -119,7 +116,7 @@ function BrandsPanel({ open, onBack }) {
   const [sortedMakes, setSortedMakes] = useState([]);
 
   // Brand list comes from the live /api/filters/ inventory; fetched the first
-  // time the user opens the Used Cars panel.
+  // time the user opens the All Cars panel.
   useEffect(() => {
     if (!open || sortedMakes.length) return;
     let active = true;
@@ -136,7 +133,7 @@ function BrandsPanel({ open, onBack }) {
         <button className="services-back-btn" onClick={onBack} aria-label="Back">
           <FaChevronLeft size={14} />
         </button>
-        <span className="services-title">Used Cars</span>
+        <span className="services-title">All Cars</span>
       </div>
       <div className="services-list brands-list">
         {sortedMakes.map((make) => (
@@ -200,11 +197,12 @@ function NavDrawer({ open, onClose }) {
             onKeyDown={(e) => e.key === "Enter" && setBrandsOpen(true)}
           >
             <FaCar size={18} className="nav-icon" />
-            <span>Used Cars</span>
+            <span>All Cars</span>
             <FaChevronDown size={12} className="nav-chevron" />
           </div>
-          <Link href="/sell-my-car" className="drawer-nav-sell">
-            <span>Looking to sell?</span>
+          <Link href="/appointment" className="drawer-nav-item">
+            <FaCalendarAlt size={18} className="nav-icon" />
+            <span>Book a Test Drive</span>
           </Link>
           <div
             className="drawer-nav-item"
@@ -217,30 +215,26 @@ function NavDrawer({ open, onClose }) {
             <span>Services</span>
             <FaChevronDown size={12} className="nav-chevron" />
           </div>
-          <Link href="/favourites" className="drawer-nav-item">
-            <FaHeart size={18} className="nav-icon" />
-            <span>Favourites</span>
-            {favCount > 0 && <span className="drawer-fav-badge">{favCount}</span>}
-          </Link>
-          <Link href="/about" className="drawer-nav-item">
-            <FaInfoCircle size={18} className="nav-icon" />
-            <span>About</span>
-          </Link>
-          <Link href="/appointment" className="drawer-nav-item">
-            <FaCalendarAlt size={18} className="nav-icon" />
-            <span>Book an Appointment</span>
-          </Link>
           <Link href="/stock" className="drawer-nav-item">
             <FaTh size={18} className="nav-icon" />
             <span>Our Stock</span>
+          </Link>
+          <Link href="/sell-my-car" className="drawer-nav-item">
+            <FaTag size={18} className="nav-icon" />
+            <span>Sell Your Car</span>
           </Link>
           <Link href="/contact" className="drawer-nav-item">
             <FaPhone size={18} className="nav-icon" />
             <span>Contact</span>
           </Link>
-          <Link href="/sell-my-car" className="drawer-nav-item">
-            <FaTag size={18} className="nav-icon" />
-            <span>Sell your car</span>
+          <Link href="/about" className="drawer-nav-item">
+            <FaInfoCircle size={18} className="nav-icon" />
+            <span>About</span>
+          </Link>
+          <Link href="/favourites" className="drawer-nav-item">
+            <FaHeart size={18} className="nav-icon" />
+            <span>Favourites</span>
+            {favCount > 0 && <span className="drawer-fav-badge">{favCount}</span>}
           </Link>
         </nav>
 

@@ -7,7 +7,6 @@ import {
   FaInfoCircle,
   FaEnvelope,
   FaCar,
-  FaTools,
   FaExchangeAlt,
   FaSearch,
   FaTruck,
@@ -45,7 +44,6 @@ const sitemapCategories = [
     links: [
       { label: "Used Cars", path: "/cars", icon: <FaCar /> },
       { label: "Our Stock", path: "/stock", icon: <MdDirectionsCar /> },
-      { label: "Dents & Paints", path: "/dents-paints", icon: <FaTools /> },
       { label: "Part Exchange", path: "/part-exchange", icon: <FaExchangeAlt /> },
       { label: "Sell My Car", path: "/sell-my-car", icon: <FaExchangeAlt /> },
       { label: "Vehicle Sourcing", path: "/vehicle-sourcing", icon: <FaSearch /> },
