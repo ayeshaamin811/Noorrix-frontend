@@ -22,7 +22,7 @@ const services = [
   {
     icon: FaMapMarkerAlt,
     title: "Local Delivery",
-    desc: "Fast and free local delivery within 100 miles. We bring the car directly to you for a test drive or final handover.",
+    desc: "Local delivery is available.",
   },
   {
     icon: FaTruckMoving,

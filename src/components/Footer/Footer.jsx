@@ -80,7 +80,6 @@ const NoorrixFooter = () => {
                 <li><Link href="/stock">Used Cars</Link></li>
                 <li><Link href="/stock">Our Stock</Link></li>
                 <li><Link href="/warranty">warrenty</Link></li>
-                <li><Link href="/dents-paints">Dents & paints</Link></li>
               </ul>
             </div>
 

@@ -6,8 +6,6 @@ import {
   FaCarSide,
   FaTruckMoving,
   FaTools,
-  FaHammer,
-  FaSprayCan,
   FaMapMarkerAlt,
   FaArrowRight,
 } from "react-icons/fa";
@@ -37,7 +35,7 @@ const services = [
     icon: FaTruckMoving,
     description: "Delivery",
     content:
-      "We bring your new vehicle straight to your doorstep anywhere across Pakistan. Our secure, fully insured delivery service ensures your car arrives in pristine condition. Our professional drivers handle every journey with the utmost care. Track your delivery in real time and receive your vehicle at a time and place that suits you — no need to visit the dealership.",
+      "Can't make it to our forecourt? Delivery is available, so we can bring your new car straight to your door. Choose your car, give us your address and a date that suits you, and our team will arrange the rest. We prepare and safety-check every car before it leaves, then hand over the keys and all the paperwork when it arrives.",
     image:
       "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=800&q=80",
   },
@@ -49,24 +47,6 @@ const services = [
       "Keep your vehicle running at its best with our comprehensive servicing packages. From routine oil changes and tyre rotations to full annual services, our certified technicians use manufacturer-approved parts and the latest diagnostic equipment. We offer flexible booking slots including weekend appointments, and provide a full health check report with every service.",
     image:
       "https://images.unsplash.com/photo-1625047509248-ec889cbff17f?w=800&q=80",
-  },
-  {
-    label: "Denting",
-    icon: FaHammer,
-    description: "Denting",
-    content:
-      "Minor dents and dings can dramatically affect your car's appearance and resale value. Our expert dent removal technicians use the latest Paintless Dent Repair (PDR) techniques to restore your bodywork to its original condition without the need for costly resprays. Fast turnaround, affordable pricing, and results that are virtually undetectable.",
-    image:
-      "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=800&q=80",
-  },
-  {
-    label: "Painting",
-    icon: FaSprayCan,
-    description: "Painting",
-    content:
-      "Transform your vehicle with our professional painting services. Whether you need a full respray, a colour change, or a panel repair, our skilled painters deliver a flawless factory-quality finish. We use premium automotive paints and state-of-the-art spray booths to ensure perfect colour matching, durability, and a stunning finish that lasts for years.",
-    image:
-      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80",
   },
 ];
 

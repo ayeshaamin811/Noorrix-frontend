@@ -536,25 +536,6 @@
   text-align: center;
 }
 
-.drawer-nav-sell {
-  display: flex;
-  align-items: center;
-  padding: 15px 20px;
-  border-bottom: 1px solid #2a2a2a;
-  cursor: pointer;
-  transition: background 0.18s;
-}
-
-.drawer-nav-sell:hover {
-  background: #242424;
-}
-
-.drawer-nav-sell span {
-  font-family: 'Montserrat', sans-serif;
-  font-size: 0.95rem;
-  font-weight: 500;
-  color: #ffffff;
-}
 /* ─── SERVICES SUB-PANEL ─────────────────────────────────── */
 .services-panel {
   position: absolute;

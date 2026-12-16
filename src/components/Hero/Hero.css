@@ -17,10 +17,17 @@
 .hero-bg {
   position: absolute;
   inset: 0;
-  background-image: url('https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=1800&auto=format&fit=crop&q=80');
+  background-image: url('/assets/images/banners/hero-banner-new.jpg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+}
+
+/* Wide screens crop more of the photo's height: show a lower part so the car's wheels stay in view */
+@media (min-width: 1600px) {
+  .hero-bg {
+    background-position: center 66%;
+  }
 }
 
 /* ─── Dark Overlay ─── */

@@ -92,7 +92,6 @@ export function buildSystemPrompt(cars = []) {
   - Book an appointment: /appointment
   - Warranty: /warranty
   - UK delivery: /delivery
-  - Dents & paints (bodywork repair): /dents-paints
   - Vehicle sourcing (we find a car for you): /vehicle-sourcing
   - Contact form: /contact
 - Any car can be reserved online with a deposit from its detail page.
