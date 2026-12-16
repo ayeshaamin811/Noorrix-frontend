@@ -37,7 +37,7 @@ const services = [
     icon: FaTruckMoving,
     description: "Delivery",
     content:
-      "We bring your new vehicle straight to your doorstep anywhere across Pakistan. Our secure, fully insured delivery service ensures your car arrives in pristine condition. Our professional drivers handle every journey with the utmost care. Track your delivery in real time and receive your vehicle at a time and place that suits you — no need to visit the dealership.",
+      "Delivery is available.",
     image:
       "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?w=800&q=80",
   },
