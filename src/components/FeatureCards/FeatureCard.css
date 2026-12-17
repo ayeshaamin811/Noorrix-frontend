@@ -8,6 +8,10 @@
 }
 
 /* === Section Heading === */
+/* Scoped to this section: .section-heading is also used by Testimonials */
+.card-wrapper .section-heading {
+  padding: 30px 0;
+}
 
 
 .sec-title::after {
