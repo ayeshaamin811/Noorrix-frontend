@@ -84,7 +84,7 @@ export function buildSystemPrompt(cars = []) {
 - Address: 16 Eastside, Cauldwell Walk, Bedford MK42 9DT
 - Phone: 07300 503113
 - Email: info@noorrixmotors.co.uk
-- Opening hours: Monday to Saturday, 9:00 AM – 6:00 PM (for Sundays, ask the customer to call and check)
+- Opening hours: every day, Monday to Sunday, 9:00 AM – 7:00 PM
 - Services and pages:
   - Browse all stock: /stock
   - Part exchange (valuation form): /part-exchange#valuation-form

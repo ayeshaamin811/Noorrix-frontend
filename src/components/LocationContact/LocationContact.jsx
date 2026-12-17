@@ -87,7 +87,7 @@ const LocationContact = () => {
               <div className="location-card-content">
                 <span className="location-card-label">Working Hours</span>
                 <span className="location-card-value">
-                  Mon – Sat: 9 AM – 8 PM
+                  Mon – Sun: 9 AM – 7 PM
                 </span>
               </div>
             </div>

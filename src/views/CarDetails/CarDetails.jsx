@@ -471,13 +471,13 @@ function EnquireCTA({ car }) {
 // VEHICLE LOCATION SECTION
 // ----------------------------------------------------------------
 const VEHICLE_HOURS = [
-  { day: "Monday",    hours: "10:00 AM to 06:00 PM" },
-  { day: "Tuesday",   hours: "10:00 AM to 06:00 PM" },
-  { day: "Wednesday", hours: "10:00 AM to 06:00 PM" },
-  { day: "Thursday",  hours: "10:00 AM to 06:00 PM" },
-  { day: "Friday",    hours: "10:00 AM to 06:00 PM" },
-  { day: "Saturday",  hours: "10:00 AM to 06:00 PM" },
-  { day: "Sunday",    hours: "11:00 AM to 04:00 PM" },
+  { day: "Monday",    hours: "09:00 AM to 07:00 PM" },
+  { day: "Tuesday",   hours: "09:00 AM to 07:00 PM" },
+  { day: "Wednesday", hours: "09:00 AM to 07:00 PM" },
+  { day: "Thursday",  hours: "09:00 AM to 07:00 PM" },
+  { day: "Friday",    hours: "09:00 AM to 07:00 PM" },
+  { day: "Saturday",  hours: "09:00 AM to 07:00 PM" },
+  { day: "Sunday",    hours: "09:00 AM to 07:00 PM" },
 ];
 
 function VehicleLocationSection({ car }) {
