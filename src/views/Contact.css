@@ -85,7 +85,7 @@
 
 .contact-hero-title {
   font-size: 3.2rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #ffffff;
   margin: 0 0 12px 0;
   line-height: 1.15;
@@ -196,8 +196,8 @@
 }
 
 .contact-info-title {
-  font-size: 2.4rem;
-  font-weight: 800;
+  font-size: var(--sec-title-size);
+  font-weight: 700;
   color: #111111;
   margin: 0 0 14px 0;
   line-height: 1.25;
@@ -352,8 +352,8 @@
 }
 
 .contact-form-left-title {
-  font-size: 2.2rem;
-  font-weight: 800;
+  font-size: var(--sec-title-size);
+  font-weight: 700;
   color: #111111;
   margin: 0;
   line-height: 1.25;
@@ -562,8 +562,8 @@
 }
 
 .contact-map-title {
-  font-size: 2rem;
-  font-weight: 800;
+  font-size: var(--sec-title-size);
+  font-weight: 700;
   color: #111111;
   margin: 0 0 14px 0;
   line-height: 1.25;
@@ -671,8 +671,8 @@
 }
 
 .contact-cta-title {
-  font-size: 2.6rem;
-  font-weight: 800;
+  font-size: var(--sec-title-size);
+  font-weight: 700;
   color: #ffffff;
   margin: 0 0 16px 0;
   line-height: 1.2;
@@ -860,12 +860,6 @@
     padding: 80px 24px;
   }
 
-  .contact-info-title,
-  .contact-form-left-title,
-  .contact-map-title {
-    font-size: 2rem;
-  }
-
   .contact-info-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
@@ -900,12 +894,6 @@
     padding: 60px 20px;
   }
 
-  .contact-info-title,
-  .contact-form-left-title,
-  .contact-map-title {
-    font-size: 1.7rem;
-  }
-
   .contact-info-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: 16px;
@@ -926,10 +914,6 @@
 
   .contact-form-row {
     grid-template-columns: 1fr;
-  }
-
-  .contact-cta-title {
-    font-size: 2rem;
   }
 
   .contact-cta-subtitle {

@@ -10,8 +10,8 @@
 }
 
 .dbs-title {
-  font-size: 44px;
-  font-weight: 800;
+  font-size: var(--sec-title-size);
+  font-weight: 700;
   color: var(--theme-color);
   margin: 0 0 12px;
   line-height: 1.15;
@@ -70,9 +70,6 @@
 }
 
 @media (max-width: 600px) {
-  .dbs-title {
-    font-size: 30px;
-  }
 
   .dbs-grid {
     grid-template-columns: 1fr;

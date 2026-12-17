@@ -38,9 +38,9 @@
 }
 .brand-hero-text { flex: 1; }
 .brand-hero-title {
-  font-family: 'Montserrat', sans-serif;
+  font-family: var(--font-main);
   font-size: 1.9rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #fff;
   margin: 0 0 0.75rem;
   line-height: 1.2;

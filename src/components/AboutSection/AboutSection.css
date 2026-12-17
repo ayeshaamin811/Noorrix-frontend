@@ -160,7 +160,7 @@
 }
 
 .about-title {
-  font-size: 38px;
+  font-size: var(--sec-title-size);
   font-weight: 700;
   color: #111827;
   line-height: 1.2;
@@ -295,9 +295,6 @@
   .about-grid {
     gap: 40px;
   }
-  .about-title {
-    font-size: 32px;
-  }
 }
 
 @media (max-width: 768px) {
@@ -321,10 +318,6 @@
 
   .about-image-wrapper {
     order: 1;
-  }
-
-  .about-title {
-    font-size: 28px;
   }
 
   .about-stats {
@@ -362,10 +355,6 @@
 @media (max-width: 480px) {
   .about-image-card img {
     height: 260px;
-  }
-
-  .about-title {
-    font-size: 24px;
   }
 
   .about-description {

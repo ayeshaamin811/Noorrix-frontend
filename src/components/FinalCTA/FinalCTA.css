@@ -63,8 +63,8 @@
 }
 
 .final-cta-title {
-  font-size: 2.8rem;
-  font-weight: 800;
+  font-size: var(--sec-title-size);
+  font-weight: 700;
   color: #ffffff;
   margin: 0 0 16px 0;
   line-height: 1.2;
@@ -154,18 +154,11 @@
     padding: 80px 24px;
   }
 
-  .final-cta-title {
-    font-size: 2.3rem;
-  }
 }
 
 @media (max-width: 768px) {
   .final-cta {
     padding: 60px 20px;
-  }
-
-  .final-cta-title {
-    font-size: 1.8rem;
   }
 
   .final-cta-subtitle {
@@ -187,10 +180,6 @@
 @media (max-width: 480px) {
   .final-cta {
     padding: 48px 16px;
-  }
-
-  .final-cta-title {
-    font-size: 1.5rem;
   }
 
   .final-cta-tag {

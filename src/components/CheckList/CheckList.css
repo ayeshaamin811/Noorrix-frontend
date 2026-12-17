@@ -14,8 +14,8 @@
 }
 
 .ic-title {
-  font-size: 32px;
-  font-weight: 900;
+  font-size: var(--sec-title-size);
+  font-weight: 700;
   color: #111111;
   margin-bottom: 8px;
   letter-spacing: -0.3px;
@@ -101,9 +101,6 @@
   .ic-wrapper {
     padding: 36px 20px 32px;
   }
-  .ic-title {
-    font-size: 24px;
-  }
   .ic-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -112,8 +109,5 @@
 @media (max-width: 480px) {
   .ic-grid {
     grid-template-columns: 1fr;
-  }
-  .ic-title {
-    font-size: 20px;
   }
 }

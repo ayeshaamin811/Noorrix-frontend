@@ -27,8 +27,8 @@
 }
 
 .faq-title {
-  font-size: 42px;
-  font-weight: 800;
+  font-size: var(--sec-title-size);
+  font-weight: 700;
   color: #ffffff;
   line-height: 1.15;
   margin: 0;
@@ -56,7 +56,7 @@
 .accordion-item {
   background: #ffffff;
   border: 1px solid var(--border-color);
-  border-left: 3px solid var(--theme-color);
+  border-left: 1px solid var(--theme-color);
   overflow: hidden;
   transition: box-shadow 0.25s ease;
 }
