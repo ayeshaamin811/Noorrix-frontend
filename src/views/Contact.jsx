@@ -39,7 +39,7 @@ const contactInfo = [
   {
     icon: <FaClock />,
     title: "Opening Hours",
-    text: "Mon – Sat: 9:00 AM – 6:00 PM\nSunday: Closed",
+    text: "Mon – Sun: 9:00 AM – 7:00 PM",
   },
 ];
 
@@ -260,7 +260,7 @@ function Contact() {
                   <span className="contact-form-detail-icon">
                     <FaClock />
                   </span>
-                  <span>Mon – Sat: 9:00 AM – 6:00 PM</span>
+                  <span>Mon – Sun: 9:00 AM – 7:00 PM</span>
                 </div>
               </div>
             </div>
