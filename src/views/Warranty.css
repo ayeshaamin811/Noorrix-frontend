@@ -87,7 +87,7 @@
 
 .wr-hero-title {
   font-size: 3.2rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #fff;
   margin: 0 0 16px;
   line-height: 1.15;
@@ -207,8 +207,8 @@
 }
 
 .wr-options-title {
-  font-size: 2.4rem;
-  font-weight: 800;
+  font-size: var(--sec-title-size);
+  font-weight: 700;
   color: var(--theme-color);
   line-height: 1.2;
   margin-bottom: 4px;
@@ -384,8 +384,8 @@
 }
 
 .wr-cta-title {
-  font-size: 2.8rem;
-  font-weight: 800;
+  font-size: var(--sec-title-size);
+  font-weight: 700;
   color: #fff;
   line-height: 1.2;
   max-width: 600px;
@@ -468,10 +468,6 @@
     font-size: 2.4rem;
   }
 
-  .wr-options-title {
-    font-size: 2rem;
-  }
-
   .wr-info-sidebar-container {
     grid-template-columns: 1fr;
     gap: 36px;
@@ -485,14 +481,6 @@
 
   .wr-features-grid {
     grid-template-columns: 1fr;
-  }
-
-  .wr-options-title {
-    font-size: 1.7rem;
-  }
-
-  .wr-cta-title {
-    font-size: 2rem;
   }
 
   .wr-hero-container,

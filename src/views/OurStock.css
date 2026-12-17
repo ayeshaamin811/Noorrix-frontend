@@ -85,7 +85,7 @@
 
 .stock-hero-title {
   font-size: 3.2rem;
-  font-weight: 800;
+  font-weight: 700;
   color: #ffffff;
   margin: 0 0 12px 0;
   line-height: 1.15;
@@ -602,7 +602,7 @@
 }
 
 .stock-browse-title {
-  font-size: 30px;
+  font-size: var(--sec-title-size);
   font-weight: 700;
   color: #1a1a1a;
   margin-bottom: 28px;

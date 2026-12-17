@@ -20,7 +20,7 @@ export default function FAQ({ faqs = [] }) {
           <h1 className="faq-title sec-title">
             Frequently
             <br />
-            asked questions
+            Asked Questions
           </h1>
         </div>
 

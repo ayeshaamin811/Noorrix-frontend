@@ -102,8 +102,8 @@
 }
 
 .smc-title {
-  font-family: 'Barlow Condensed', 'Arial Black', sans-serif;
-  font-weight: 800;
+  font-family: var(--font-main);
+  font-weight: 700;
   font-size: 86px;
   line-height: 0.9;
   letter-spacing: -0.01em;
@@ -1102,8 +1102,8 @@ textarea.smc-input {
 }
 
 .smc-section-title {
-  font-size: 46px;
-  font-weight: 800;
+  font-size: var(--sec-title-size);
+  font-weight: 700;
   letter-spacing: -0.04em;
   line-height: 1.12;
   color: #12121c;
@@ -1228,10 +1228,6 @@ textarea.smc-input {
 
   .smc-summary {
     text-align: left;
-  }
-
-  .smc-section-title {
-    font-size: 38px;
   }
 
   .smc-how-grid {
@@ -1656,7 +1652,6 @@ textarea.smc-input {
   }
 
   .smc-section-title {
-    font-size: 28px;
     margin-bottom: 10px;
   }
 

@@ -103,7 +103,7 @@
 
 .sm-hero-title {
   font-size: 3.8rem;
-  font-weight: 900;
+  font-weight: 700;
   color: #0f172a;
   margin: 0 0 20px;
   line-height: 1.1;
@@ -310,8 +310,8 @@
 }
 
 .sm-categories-title {
-  font-size: 2rem;
-  font-weight: 800;
+  font-size: var(--sec-title-size);
+  font-weight: 700;
   color: #111827;
   margin: 0 0 14px 0;
   line-height: 1.2;
@@ -537,8 +537,8 @@
 }
 
 .sm-contact-title {
-  font-size: 2.2rem;
-  font-weight: 800;
+  font-size: var(--sec-title-size);
+  font-weight: 700;
   color: #ffffff;
   margin: 0 0 16px 0;
   line-height: 1.2;
@@ -661,8 +661,6 @@
 ════════════════════════════════════════ */
 @media (max-width: 1024px) {
   .sm-hero-title { font-size: 2.8rem; }
-  .sm-categories-title { font-size: 1.7rem; }
-  .sm-contact-title { font-size: 1.8rem; }
   .sm-intro-card { padding: 32px 28px; }
   .sm-categories-grid { grid-template-columns: repeat(2, 1fr); }
 }
@@ -716,11 +714,9 @@
 
   .sm-categories-section { padding: 50px 0; }
   .sm-categories-header { margin-bottom: 32px; }
-  .sm-categories-title { font-size: 1.4rem; }
   .sm-category-card { padding: 26px 22px; }
 
   .sm-contact-section { padding: 50px 0; }
-  .sm-contact-title { font-size: 1.5rem; }
   .sm-contact-subtitle { font-size: 0.95rem; }
   .sm-contact-details { flex-direction: column; align-items: stretch; }
   .sm-contact-item { max-width: 100%; }
@@ -730,5 +726,4 @@
 @media (max-width: 400px) {
   .sm-hero-title { font-size: 1.6rem; }
   .sm-hero-badge { font-size: 0.75rem; padding: 6px 14px; }
-  .sm-categories-title { font-size: 1.2rem; }
 }

@@ -108,7 +108,7 @@
 
 .cp-hero-title {
   font-size: 3.8rem;
-  font-weight: 900;
+  font-weight: 700;
   color: #0f172a;
   margin: 0 0 20px;
   line-height: 1.1;
@@ -438,8 +438,8 @@
 }
 
 .cp-sections-title {
-  font-size: 2rem;
-  font-weight: 800;
+  font-size: var(--sec-title-size);
+  font-weight: 700;
   color: #111827;
   margin: 0 0 14px 0;
   line-height: 1.2;
@@ -602,8 +602,8 @@
 }
 
 .cp-table-title {
-  font-size: 1.75rem;
-  font-weight: 800;
+  font-size: var(--sec-title-size);
+  font-weight: 700;
   color: #111827;
   margin: 0 0 10px 0;
   line-height: 1.2;
@@ -848,8 +848,8 @@
 }
 
 .cp-contact-title {
-  font-size: 2.2rem;
-  font-weight: 800;
+  font-size: var(--sec-title-size);
+  font-weight: 700;
   color: #ffffff;
   margin: 0 0 16px 0;
   line-height: 1.2;
@@ -972,9 +972,6 @@
 ════════════════════════════════════════ */
 @media (max-width: 1024px) {
   .cp-hero-title { font-size: 2.8rem; }
-  .cp-sections-title,
-  .cp-table-title { font-size: 1.7rem; }
-  .cp-contact-title { font-size: 1.8rem; }
   .cp-intro-card { padding: 32px 28px; }
   .cp-quicknav-grid { grid-template-columns: repeat(2, 1fr); }
 }
@@ -1032,12 +1029,10 @@
 
   .cp-sections-section { padding: 50px 0; }
   .cp-sections-header { margin-bottom: 32px; }
-  .cp-sections-title { font-size: 1.4rem; }
   .cp-section-card { padding: 26px 22px; }
   .cp-section-card-num { font-size: 1.8rem; top: 10px; right: 12px; }
 
   .cp-table-section { padding: 50px 0; }
-  .cp-table-title { font-size: 1.3rem; }
   .cp-cookie-table { font-size: 0.82rem; }
   .cp-cookie-table thead th,
   .cp-cookie-table tbody td { padding: 12px 14px; }
@@ -1046,7 +1041,6 @@
   .cp-notice-title { font-size: 1.05rem; }
 
   .cp-contact-section { padding: 50px 0; }
-  .cp-contact-title { font-size: 1.5rem; }
   .cp-contact-subtitle { font-size: 0.95rem; }
   .cp-contact-details { flex-direction: column; align-items: stretch; }
   .cp-contact-item { max-width: 100%; }
@@ -1056,8 +1050,6 @@
 @media (max-width: 400px) {
   .cp-hero-title { font-size: 1.6rem; }
   .cp-hero-badge { font-size: 0.75rem; padding: 6px 14px; }
-  .cp-sections-title,
-  .cp-table-title { font-size: 1.2rem; }
   .cp-quicknav-item { padding: 12px 14px; }
   .cp-quicknav-label { font-size: 0.8rem; }
 }

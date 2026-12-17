@@ -17,6 +17,27 @@
 
   /* Shadows */
   --shadow-sm: 0 2px 8px rgba(44, 48, 88, 0.06);
+
+  /* Section headings: every section title on the site uses this size */
+  --sec-title-size: 42px;
+}
+
+@media (max-width: 1024px) {
+  :root {
+    --sec-title-size: 36px;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --sec-title-size: 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --sec-title-size: 28px;
+  }
 }
 
 /* =========================
@@ -83,8 +104,9 @@ button {
   padding: 70px 20px;
 }
 .sec-title {
-  font-size: 42px;
+  font-size: var(--sec-title-size);
   font-weight: 700;
+  line-height: 1.2;
   color: #fff;
   display: inline-block;
   position: relative;
@@ -98,8 +120,4 @@ button {
   .sp {
     padding: 40px 14px;
   }
-  .sec-title {
-  font-size: 32px;
-  line-height: 38px;
-}
 }

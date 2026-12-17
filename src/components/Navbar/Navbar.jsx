@@ -37,7 +37,7 @@ import {
   FaTag,
   FaUserCircle,
   FaSignOutAlt,
-  FaCalendarAlt 
+  FaCalendarAlt,
 } from "react-icons/fa";
 
 // ─── Mobile Contact Dropdown ──────────────────────────────────────────────────
@@ -329,17 +329,16 @@ export default function AffordableCarCentreHeader() {
           {/* ─── Right Side ─────────────────────────────────────── */}
           <div className="flex items-center gap-3 px-4 sm:px-6">
 
-            {/* Favourites — desktop only */}
+            {/* Favourites */}
             <Link href="/favourites" className="acc-icon-outline-btn acc-desktop-only" aria-label="Favourites">
-              <FaHeart size={16} />
+              <FaHeart size={15} />
               {favCount > 0 && <span className="acc-fav-badge">{favCount}</span>}
             </Link>
 
-            {/* Reviews — desktop only */}
-            <button className="acc-reviews-btn acc-desktop-only">Reviews</button>
-
-            {/* Login / Account — desktop only */}
-            {user ? (
+            {/* Account — only once someone is signed in, so they can log out.
+                There's no Login button: sign-in happens when it's needed
+                (saving a favourite, checkout). */}
+            {user && (
               <div className="acc-user-menu acc-desktop-only" ref={userMenuRef}>
                 <button
                   className="acc-user-btn"
@@ -360,28 +359,31 @@ export default function AffordableCarCentreHeader() {
                   </div>
                 )}
               </div>
-            ) : (
-              <Link href="/login" className="acc-login-btn acc-desktop-only">Login</Link>
             )}
 
-            {/* Contact Us — desktop only */}
+            {/* Reviews (the /reviews page is coming next) */}
+            <Link href="/reviews" className="acc-reviews-btn acc-desktop-only">Reviews</Link>
+
+            {/* Contact Us — the one solid pink button */}
             <Link href="/contact" className="acc-contact-us-btn acc-desktop-only">Contact Us</Link>
 
-            {/* Phone Numbers — desktop only */}
-            <div className="acc-desktop-only acc-phone-block">
-              <a href="tel:07300503113" className="flex items-center gap-2 acc-phone-link">
-                <FaPhoneVolume size={13} color="#fff" />
-                <span className="acc-contact-number">07300503113</span>
-              </a>
-            </div>
+            {/* Call us — the text hides on narrower desktops, the icon stays */}
+            <a href="tel:07300503113" className="acc-call-block acc-desktop-only" aria-label="Call us on 07300 503113">
+              <span className="acc-call-icon">
+                <FaPhoneAlt size={14} aria-hidden="true" />
+              </span>
+              <span className="acc-call-text">
+                <span className="acc-call-label">Call us</span>
+                <span className="acc-contact-number">07300 503113</span>
+              </span>
+            </a>
 
-            {/* WhatsApp — always visible */}
+            {/* WhatsApp (hidden on mobile by .acc-social-btn) */}
             <a
               href="https://wa.me/447300503113"
               target="_blank"
               rel="noopener noreferrer"
-              className="acc-social-btn"
-              style={{ backgroundColor: "#25D366" }}
+              className="acc-social-btn acc-whatsapp-btn"
               aria-label="WhatsApp"
             >
               <FaWhatsapp size={20} />

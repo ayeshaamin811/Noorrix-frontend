@@ -2,9 +2,8 @@
 import React, { useRef, useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation, Pagination, Autoplay } from "swiper/modules";
+import { Pagination, Autoplay } from "swiper/modules";
 import "swiper/css";
-import "swiper/css/navigation";
 import "swiper/css/pagination";
 import {
   FaCalendarAlt,
@@ -14,6 +13,7 @@ import {
   FaGasPump,
   FaClone,
   FaPhoneAlt,
+  FaArrowRight,
 } from "react-icons/fa";
 import { getCars } from "../../lib/cars";
 import AutoTraderBadge from "../AutoTraderBadge/AutoTraderBadge";
@@ -69,8 +69,7 @@ const FeatureCard = () => {
         </div>
       ) : (
       <Swiper
-        modules={[Navigation, Pagination, Autoplay]}
-        navigation
+        modules={[Pagination, Autoplay]}
         pagination={{ clickable: true }}
         autoplay={{ delay: 3000, disableOnInteraction: false }}
         loop={true}
@@ -166,7 +165,10 @@ const FeatureCard = () => {
       </Swiper>
       )}
       <div className="view-all-stock-wrapper">
-        <a href="/stock" className="view-all-stock-link">View All Stock</a>
+        <a href="/stock" className="view-all-stock-link">
+          View All Stock
+          <FaArrowRight className="view-all-stock-icon" aria-hidden="true" />
+        </a>
       </div>
     </div>
   );

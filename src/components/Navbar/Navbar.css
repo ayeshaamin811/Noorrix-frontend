@@ -55,23 +55,6 @@
   margin-bottom: 2px;
 }
 
-.acc-phone-link {
-  text-decoration: none;
-  color: inherit;
-}
-.acc-phone-link:hover .acc-contact-number {
-  text-decoration: underline;
-}
-
-.acc-contact-number {
-  font-family: 'Montserrat', sans-serif;
-  font-size: 1.05rem;
-  font-weight: 700;
-  color: #fff;
-  white-space: nowrap;
-  letter-spacing: 0.01em;
-}
-
 /* Social Buttons */
 .acc-social-btn {
   width: 36px;
@@ -139,28 +122,30 @@
   margin: 0 4px;
 }
 
-/* ─── RIGHT SIDE BUTTONS ─────────────────────────────────── */
+/* ─── RIGHT SIDE (desktop) ───────────────────────────────────
+   Favourites, Reviews, Contact Us, call, WhatsApp — evenly spaced.
+   Everything is a 40px square, pill or circle. Visibility comes from
+   .acc-desktop-only, so these rules never set display. */
 
-/* Outline icon button (heart) — desktop */
+/* Glass icon button (favourites) */
 .acc-icon-outline-btn {
   position: relative;
-  width: 38px;
-  height: 38px;
-  border-radius: 8px;
-  border: 1.5px solid #d0cde1;
-  background: #fff;
-  color: #2d3058;
-  display: flex;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  transition: border-color 0.2s, color 0.2s;
+  transition: background 0.2s, border-color 0.2s;
   flex-shrink: 0;
 }
 
 .acc-icon-outline-btn:hover {
+  background: var(--theme-color);
   border-color: var(--theme-color);
-  color: var(--theme-color);
 }
 
 .acc-fav-badge {
@@ -179,49 +164,142 @@
   text-align: center;
 }
 
-/* Reviews button */
-.acc-reviews-btn {
-  background: var(--theme-color);
-  display: none !important;
-  color: #fff;
-  border: none;
-  border-radius: 8px;
-  padding: 9px 20px;
+/* Text buttons share the heart's rounded-square shape so the row lines up */
+.acc-reviews-btn,
+.acc-contact-us-btn {
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 40px;
+  border-radius: 10px;
   font-family: 'Montserrat', sans-serif;
-  font-size: 0.88rem;
-  font-weight: 700;
-  cursor: pointer;
-  transition: background 0.2s;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-decoration: none;
   white-space: nowrap;
+  cursor: pointer;
 }
 
-/* Contact Us button */
-.acc-contact-us-btn {
-  background: #1a1a1a;
-  border: 1px solid #ffff !important;
+/* Reviews — outlined pink button */
+.acc-reviews-btn {
+  padding: 0 14px;
+  background: rgba(172, 28, 122, 0.14);
+  border: 1px solid rgba(172, 28, 122, 0.85);
   color: #fff;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.acc-reviews-btn:hover {
+  background: var(--theme-color);
+  border-color: var(--theme-color);
+}
+
+/* Contact Us — the one solid pink button */
+.acc-contact-us-btn {
+  padding: 0 14px;
+  background: linear-gradient(135deg, #c42a90 0%, var(--theme-color) 55%, var(--hover-color) 100%);
   border: none;
-  border-radius: 8px;
-  padding: 9px 20px;
-  font-family: 'Montserrat', sans-serif;
-  font-size: 0.88rem;
-  font-weight: 700;
-  cursor: pointer;
-  transition: background 0.2s;
-  white-space: nowrap;
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(172, 28, 122, 0.4);
+  transition: box-shadow 0.2s, transform 0.15s, filter 0.2s;
 }
 
 .acc-contact-us-btn:hover {
-  background: var(--theme-color);
-  border: 1px solid var(--theme-color) !important;
+  filter: brightness(1.08);
+  box-shadow: 0 8px 22px rgba(172, 28, 122, 0.55);
+  transform: translateY(-1px);
 }
 
-/* Phone block — desktop */
-.acc-phone-block {
+/* Call us — round icon plus a two-line label and number */
+.acc-call-block {
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #fff;
+}
+
+.acc-call-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(172, 28, 122, 0.18);
+  border: 1px solid rgba(172, 28, 122, 0.55);
+  color: #fff;
+  flex-shrink: 0;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.acc-call-block:hover .acc-call-icon {
+  background: var(--theme-color);
+  border-color: var(--theme-color);
+}
+
+.acc-call-text {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  gap: 2px;
+  line-height: 1.2;
+}
+
+.acc-call-label {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.acc-contact-number {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+  white-space: nowrap;
+  letter-spacing: 0.02em;
+  transition: color 0.2s;
+}
+
+.acc-call-block:hover .acc-contact-number {
+  color: #e45fb6;
+}
+
+/* WhatsApp — solid brand-green circle */
+.acc-whatsapp-btn {
+  width: 40px;
+  height: 40px;
+  background: #25d366;
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(37, 211, 102, 0.3);
+  transition: box-shadow 0.2s, transform 0.15s, filter 0.2s;
+}
+
+.acc-whatsapp-btn:hover {
+  opacity: 1;
+  transform: translateY(-1px);
+  filter: brightness(1.06);
+  box-shadow: 0 6px 18px rgba(37, 211, 102, 0.45);
+}
+
+/* Keyboard focus for everything in the row */
+.acc-icon-outline-btn:focus-visible,
+.acc-user-btn:focus-visible,
+.acc-reviews-btn:focus-visible,
+.acc-contact-us-btn:focus-visible,
+.acc-call-block:focus-visible,
+.acc-whatsapp-btn:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+/* Narrower desktops: keep the call icon, drop its text */
+@media (max-width: 1100px) {
+  .acc-call-text {
+    display: none;
+  }
 }
 
 /* ─── DESKTOP / MOBILE VISIBILITY HELPERS ────────────────── */
@@ -640,24 +718,6 @@
     height: 78px;
 }
 }
-/* Login Button — Navbar */
-.acc-login-btn {
-  background: var(--theme-color);
-  color: #fff;
-  border-radius: 8px;
-  padding: 11px 20px;
-  font-family: 'Montserrat', sans-serif;
-  font-size: 0.88rem;
-  font-weight: 700;
-  text-decoration: none;
-  cursor: pointer;
-  transition: background 0.2s;
-  white-space: nowrap;
-}
-
-.acc-login-btn:hover {
-  background: #333;
-}
 
 /* ─── Logged-in user menu ─────────────────────────────── */
 .acc-user-menu {
@@ -668,20 +728,22 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  background: var(--theme-color);
+  height: 40px;
+  background: transparent;
   color: #fff;
-  border: none;
-  border-radius: 8px;
-  padding: 9px 16px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  padding: 0 14px 0 12px;
   font-family: 'Montserrat', sans-serif;
-  font-size: 0.88rem;
-  font-weight: 700;
+  font-size: 14px;
+  font-weight: 600;
   cursor: pointer;
-  transition: background 0.2s;
+  transition: background 0.2s, border-color 0.2s;
   white-space: nowrap;
 }
 .acc-user-btn:hover {
-  background: var(--hover-color, #8a1560);
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.16);
 }
 
 .acc-user-name {

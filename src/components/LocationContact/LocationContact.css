@@ -18,8 +18,8 @@
 }
 
 .location-heading {
-  font-size: 2.2rem;
-  font-weight: 800;
+  font-size: var(--sec-title-size);
+  font-weight: 700;
   color: #111111;
   margin: 0 0 12px 0;
   line-height: 1.25;
@@ -161,9 +161,6 @@
     gap: 32px;
   }
 
-  .location-heading {
-    font-size: 1.9rem;
-  }
 }
 
 @media (max-width: 900px) {
@@ -181,10 +178,6 @@
     padding: 48px 20px;
   }
 
-  .location-heading {
-    font-size: 1.65rem;
-  }
-
   .location-card {
     padding: 18px 22px;
   }
@@ -193,10 +186,6 @@
 @media (max-width: 480px) {
   .location-section {
     padding: 36px 16px;
-  }
-
-  .location-heading {
-    font-size: 1.4rem;
   }
 
   .location-map-wrapper {

@@ -18,8 +18,8 @@
 }
 
 .sc-title {
-  font-size: clamp(28px, 4vw, 48px);
-  font-weight: 900;
+  font-size: var(--sec-title-size);
+  font-weight: 700;
   color: #fff;
   margin: 0 0 14px;
   line-height: 1.15;

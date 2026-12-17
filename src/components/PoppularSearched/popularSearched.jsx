@@ -168,7 +168,7 @@ export default function PopularSearches() {
 
   return (
     <section className="popular-searches-section wrapper">
-      <h2 className="section-title sec-title">Popular searches</h2>
+      <h2 className="section-title sec-title">Popular Searches</h2>
 
       {/* Tab Nav */}
       <div className="tabs-wrapper">
@@ -193,7 +193,7 @@ export default function PopularSearches() {
 
       {/* Cards Row */}
       <div className="cards-container">
-        <div className="cards-scroll">
+        <div className={`cards-scroll${activeTab === "Make" ? " cards-scroll--make" : ""}`}>
           {renderCards()}
         </div>
 

@@ -20,7 +20,7 @@
 }
 
 .sc-title {
-  font-size: 1.75rem;
+  font-size: var(--sec-title-size);
   font-weight: 700;
   color: #fff;
   margin: 0;
@@ -280,9 +280,6 @@
 
 /* ── Responsive ── */
 @media (max-width: 768px) {
-  .sc-title {
-    font-size: 1.35rem;
-  }
 
   .sc-nav-btn {
     width: 36px;

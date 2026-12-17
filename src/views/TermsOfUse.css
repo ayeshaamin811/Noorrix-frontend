@@ -109,7 +109,7 @@
 
 .tu-hero-title {
   font-size: 3.8rem;
-  font-weight: 900;
+  font-weight: 700;
   color: #0f172a;
   margin: 0 0 20px;
   line-height: 1.1;
@@ -449,8 +449,8 @@
 }
 
 .tu-sections-title {
-  font-size: 2rem;
-  font-weight: 800;
+  font-size: var(--sec-title-size);
+  font-weight: 700;
   color: #111827;
   margin: 0 0 14px 0;
   line-height: 1.2;
@@ -683,8 +683,8 @@
 }
 
 .tu-contact-title {
-  font-size: 2.2rem;
-  font-weight: 800;
+  font-size: var(--sec-title-size);
+  font-weight: 700;
   color: #ffffff;
   margin: 0 0 16px 0;
   line-height: 1.2;
@@ -812,13 +812,8 @@
     font-size: 2.8rem;
   }
 
-  .tu-sections-title,
   .tu-quicknav-title {
     font-size: 1.7rem;
-  }
-
-  .tu-contact-title {
-    font-size: 1.8rem;
   }
 
   .tu-cover-card {
@@ -932,10 +927,6 @@
     margin-bottom: 32px;
   }
 
-  .tu-sections-title {
-    font-size: 1.4rem;
-  }
-
   .tu-section-card {
     padding: 26px 22px;
   }
@@ -959,10 +950,6 @@
 
   .tu-contact-section {
     padding: 50px 0;
-  }
-
-  .tu-contact-title {
-    font-size: 1.5rem;
   }
 
   .tu-contact-subtitle {
@@ -995,7 +982,6 @@
     padding: 6px 14px;
   }
 
-  .tu-sections-title,
   .tu-quicknav-title {
     font-size: 1.2rem;
   }
