@@ -336,29 +336,44 @@
   }
 }
 
-/* Mobile: one full-width brand card per row */
+/* Mobile: small brand cards that stretch to fill the row, so the grid sits
+   centred with no empty space on the right */
 @media (max-width: 767px) {
   .cards-scroll--make {
-    grid-template-columns: 1fr;
-    gap: 20px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
   }
 
   .make-card {
-    height: auto;
-    padding: 10px 0px;
-    gap: 8px;
-    border-width: 4px;
-    border-radius: 16px;
+    height: 76px;
+    padding: 10px 4px;
+    gap: 6px;
+    border-width: 2px;
+    border-radius: 10px;
   }
 
   .make-logo {
-    width: 124px;
-    height: 48px;
+    width: 72px;
+    height: 28px;
   }
 
   .make-label {
-    font-size: 16px;
+    font-size: 12px;
     font-weight: 700;
+  }
+}
+
+/* Phones: three per row */
+@media (max-width: 560px) {
+  .cards-scroll--make {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Narrow phones: a smaller label so "Mercedes-Benz" still fits */
+@media (max-width: 380px) {
+  .make-label {
+    font-size: 11px;
   }
 }
 
@@ -370,4 +385,17 @@
     font-size: 0.75rem;
   }
 
+}
+
+/* Phones (≤480px): the section heading is centred. The tag above the title,
+   its underline bar and its short intro line are centred with it; longer
+   text, cards and grids keep their own alignment. */
+@media (max-width: 480px) {
+  .section-title {
+    display: block;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+  }
 }

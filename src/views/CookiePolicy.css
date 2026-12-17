@@ -1053,3 +1053,13 @@
   .cp-quicknav-item { padding: 12px 14px; }
   .cp-quicknav-label { font-size: 0.8rem; }
 }
+
+/* Phones (≤480px): the section heading is centred. The tag above the title,
+   its underline bar and its short intro line are centred with it; longer
+   text, cards and grids keep their own alignment. */
+@media (max-width: 480px) {
+  .cp-table-header {
+    align-items: center;
+    text-align: center;
+  }
+}

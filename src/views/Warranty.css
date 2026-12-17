@@ -492,3 +492,16 @@
     padding: 48px 20px;
   }
 }
+
+/* Phones (≤480px): the section heading is centred. The tag above the title,
+   its underline bar and its short intro line are centred with it; longer
+   text, cards and grids keep their own alignment. */
+@media (max-width: 480px) {
+  .wr-options-tag {
+    text-align: center;
+  }
+
+  .wr-options-title {
+    text-align: center;
+  }
+}

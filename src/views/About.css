@@ -1078,3 +1078,16 @@
     font-size: 0.72rem;
   }
 }
+
+/* Phones (≤480px): the section heading is centred. The tag above the title,
+   its underline bar and its short intro line are centred with it; longer
+   text, cards and grids keep their own alignment. */
+@media (max-width: 480px) {
+  .about-story-tag {
+    align-self: center;
+  }
+
+  .about-story-title {
+    text-align: center;
+  }
+}
