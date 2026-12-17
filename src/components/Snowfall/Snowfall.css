@@ -1,0 +1,70 @@
+/* Above the page content, below the navbar, menu drawer, popups and chat (all z-index 98+).
+   pointer-events: none lets every click and tap through to the page. */
+.snowfall {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* Each flake is a strip as tall as the screen with the dot at its top, so moving
+   the strip by 100% always ends at the bottom edge, whatever the screen height. */
+.snowflake {
+  position: absolute;
+  top: -12px;
+  bottom: 0;
+  left: var(--left);
+  width: var(--size);
+  opacity: var(--opacity);
+  animation: snow-fall var(--fall) linear var(--delay) infinite;
+}
+
+.snowflake::before {
+  content: "";
+  display: block;
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  background: #d5defc; /* icy blue: reads as white on dark sections, still visible on white ones */
+  animation: snow-sway var(--sway-time) ease-in-out var(--delay) infinite alternate;
+}
+
+@keyframes snow-fall {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 100%, 0);
+  }
+}
+
+@keyframes snow-sway {
+  from {
+    transform: translate3d(calc(var(--sway) * -1), 0, 0);
+  }
+  to {
+    transform: translate3d(var(--sway), 0, 0);
+  }
+}
+
+/* Fewer flakes on small screens */
+@media (max-width: 900px) {
+  .snowflake:nth-child(n + 39) {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .snowflake:nth-child(n + 25) {
+    display: none;
+  }
+}
+
+/* Visitors who turned animations off get still snow */
+@media (prefers-reduced-motion: reduce) {
+  .snowflake,
+  .snowflake::before {
+    animation-play-state: paused;
+  }
+}
